@@ -1,14 +1,14 @@
 === Document Embedder Addons for Elementor – Embed Documents in Elementor Websites ===
 Plugin Name: Document Embedder Addons for Elementor – Embed Documents in Elementor Websites
-Version: 1.2.4
+Version: 1.2.5
 Author: bplugins, abuhayat, shehabulislam
 Author URI: http://bplugins.com
 Plugin URI: https://bplugins.com/products/document-embedder-addons-for-elementor
 Contributors: abuhayat,bplugins, shehabulislam, hazrath
 Tags: elementor, elementor addons, elementor widget, embed pdf, google docs
-Requires at least: 5.3
+Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 1.2.4
+Stable tag: 1.2.5
 Requires PHP: 7.1
 Donate link: https://www.buymeacoffee.com/abuhayat
 License: GPLv3 or later
@@ -256,6 +256,9 @@ Our dedicated support team is ready to help! Please submit your questions or iss
 11. Google Slide Viewer
 
 == Changelog ==
+
+= 1.2.5 17-Dec-26 =
+* Fixed: JavaScript conflict with the standalone DearFlip plugin (`DFLIP.getOptions is not a function`) by registering DearFlip assets conditionally.
 
 = 1.2.4 25-Oct-26 =
 * New: Added "iFrame Attribute Title" setting to customize iframe title attribute
